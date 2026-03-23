@@ -1,0 +1,29 @@
+/* Dashboard-specific layout overrides.
+   Base colors/typography come from styles.css */
+
+body {
+  display: block;
+  align-items: unset;
+  justify-content: unset;
+}
+
+/* Invite form row */
+#invite-form .form-group {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+#invite-form .form-group input { flex: 1; }
+#invite-form .form-group button { width: auto; padding: 13px 22px; }
+
+/* Responsive grid */
+@media (max-width: 900px) {
+  .dashboard-main { grid-template-columns: 1fr; }
+  .invitations-section,
+  .leaderboard-section,
+  .match-history-section { grid-column: 1; grid-row: auto; }
+}
+@media (max-width: 480px) {
+  #invite-form .form-group { flex-direction: column; }
+  #invite-form .form-group button { width: 100%; }
+}
